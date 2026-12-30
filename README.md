@@ -2,7 +2,7 @@
 
 A lightweight desktop QR code generator built with C++17 and wxWidgets. Type or paste any text or URL to generate a live, standards-compliant QR code ready to copy to the clipboard or export as PNG or SVG.
 
-![Screenshot](assets/screenshot.png)
+![Screenshot](docs/QRCG-screenshot.png)
 
 ## Features
 - **Live Preview:** Instant double-buffered rendering with a standard 4-module quiet zone.
