@@ -26,4 +26,4 @@ cmake --build build --config Release
 
 ## License & Acknowledgments
 - Released under the **MIT License** (see `LICENSE`).
-- QR code encoding powered by [Project Nayuki's QR Code generator](https://github.com) (MIT License).
+- QR code encoding powered by [Project Nayuki's QR Code generator](https://github.com/nayuki/QR-Code-generator) (MIT License).
