@@ -18,8 +18,8 @@ A lightweight desktop QR code generator built with C++17 and wxWidgets. Type or 
 
 ### CMake Build
 ```bash
-git clone https://github.com<your-username>/<your-repo-name>.git
-cd <your-repo-name>
+git clone https://github.com/wildwood-code/QR-code-generator.git
+cd QR-code-generator
 cmake -B build -DCMAKE_BUILD_TYPE=Release
 cmake --build build --config Release
 ```
